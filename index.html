@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Animal Asset Catalogue - Free Game Assets</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header id="site-header">
+    <h1>🐾 3D Animal Asset Catalogue</h1>
+  <p>Free animated 3D animals + sounds — apne game me directly use karo</p>
+</header>
+
+  <nav id="cat-tabs">
+    <button class="cat-tab active" data-cat="all">Sab (480)</button>
+    <button class="cat-tab" data-cat="farm">Khet / Farm</button>
+    <button class="cat-tab" data-cat="wild">Jungle / Wild</button>
+    <button class="cat-tab" data-cat="pets">Paltoo / Pets</button>
+    <button class="cat-tab" data-cat="dinosaur">Dinosaur / Jansher</button>
+    <button class="cat-tab" data-cat="enemy">Enemies / Dushman</button>
+    <button class="cat-tab" data-cat="water">Water Animals / Jalchari</button>
+    <button class="cat-tab" data-cat="vehicle">Vehicles / Gaadiyan</button>
+    <button class="cat-tab" data-cat="weapon">Weapons / Hathiyaar</button>
+    <button class="cat-tab" data-cat="environment">Environment / Mahaul</button>
+    <button class="cat-tab" data-cat="character">Characters / Character</button>
+    <button class="cat-tab" data-cat="food">Food / Khana</button>
+    <button class="cat-tab" data-cat="building">Buildings / Imarate</button>
+    <button class="cat-tab" data-cat="pirate">Pirate / Sutandar</button>
+    <button class="cat-tab" data-cat="interior">Interior / Ghar Ka Saman</button>
+    <button class="cat-tab" data-cat="scifi">Sci-Fi / Vigyan Kalp</button>
+    <button class="cat-tab" data-cat="fantasy">Fantasy / Jadoo Ka Duniya</button>
+  </nav>
+
+  <main>
+    <section id="viewer-section">
+      <div id="stage">
+        <div id="stage-overlay">
+          <h2 id="stage-title">Koi animal select karo</h2>
+          <p id="stage-sub">Card pe click karo ya "Dekho" dabao</p>
+        </div>
+      </div>
+
+      <div id="viewer-controls">
+        <label>Animation
+          <select id="anim-select">
+            <option value="Walk">Walk</option>
+            <option value="Idle">Idle</option>
+            <option value="Gallop">Gallop</option>
+            <option value="Eating">Eat</option>
+            <option value="Attack">Attack</option>
+          </select>
+        </label>
+        <button id="play-sound-btn">🔊 Awaz</button>
+        <label class="check"><input type="checkbox" id="rotate-toggle" checked /> Auto-rotate</label>
+        <button id="reset-cam-btn">🎥 Reset</button>
+      </div>
+    </section>
+
+    <section id="cards-section">
+      <div id="animal-cards"></div>
+    </section>
+
+    <section id="sfx-section">
+      <h2>🎵 Game Sound Effects (Ready to use)</h2>
+      <p>Ye SFX maine generate kiye hain — game UI, quiz, feedback ke liye. Files: <code>public/sounds/sfx/</code></p>
+      <div id="sfx-grid"></div>
+    </section>
+
+    <section id="sources-section">
+      <h2>📦 Aur assets kahan se milenge (Free)</h2>
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Source</th><th>License</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>3D Animated Animals</td><td><a href="https://quaternius.com/packs/ultimateanimatedanimals.html" target="_blank" rel="noopener">Quaternius - Ultimate Animated Animal Pack</a></td><td>CC0</td></tr>
+          <tr><td>3D Animated Farm Animals</td><td><a href="https://quaternius.com/packs/farmanimal.html" target="_blank" rel="noopener">Quaternius - Farm Animal Pack</a></td><td>CC0</td></tr>
+          <tr><td>3D Animated Dinosaurs</td><td><a href="https://quaternius.com/packs/animateddinosaurs.html" target="_blank" rel="noopener">Quaternius - Animated Dinosaur Pack</a></td><td>CC0</td></tr>
+          <tr><td>3D Animated Fish / Sea</td><td><a href="https://quaternius.com/packs/animatedfish.html" target="_blank" rel="noopener">Quaternius - Animated Fish Pack</a></td><td>CC0</td></tr>
+          <tr><td>3D Characters / UI Icons</td><td><a href="https://quaternius.com" target="_blank" rel="noopener">Quaternius - All Packs</a></td><td>CC0</td></tr>
+          <tr><td>3D Models Search</td><td><a href="https://sketchfab.com/search?type=models&features=downloadable" target="_blank" rel="noopener">Sketchfab (filter: downloadable)</a></td><td>CC0 / CC-BY</td></tr>
+          <tr><td>Low-poly 3D Models</td><td><a href="https://poly.pizza" target="_blank" rel="noopener">Poly Pizza</a></td><td>CC0 / CC-BY</td></tr>
+          <tr><td>2D Icons / UI Assets</td><td><a href="https://kenney.nl" target="_blank" rel="noopener">Kenney.nl</a></td><td>CC0</td></tr>
+          <tr><td>2D Game Assets Pack</td><td><a href="https://opengameart.org" target="_blank" rel="noopener">OpenGameArt</a></td><td>Mixed</td></tr>
+          <tr><td>Animal Sounds</td><td><a href="https://commons.wikimedia.org/wiki/Category:Audio_files_of_animal_sounds" target="_blank" rel="noopener">Wikimedia Commons Animal Sounds</a></td><td>CC0 / CC-BY-SA</td></tr>
+          <tr><td>Free Sound Effects</td><td><a href="https://mixkit.co/free-sound-effects/animals/" target="_blank" rel="noopener">Mixkit - Animal SFX</a></td><td>Free license</td></tr>
+          <tr><td>Free Sound Effects (large)</td><td><a href="https://freesound.org" target="_blank" rel="noopener">Freesound.org</a></td><td>Mixed</td></tr>
+          <tr><td>Free Game Music</td><td><a href="https://mixkit.co/free-stock-music/" target="_blank" rel="noopener">Mixkit - Music</a></td><td>Free license</td></tr>
+          <tr><td>Character Animations</td><td><a href="https://www.mixamo.com" target="_blank" rel="noopener">Adobe Mixamo</a></td><td>Free</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Sabse important: Quaternius ke saare packs <strong>CC0</strong> hain matlab free, commercial projects me bhi bina credit ke use kar sakte ho.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Assets: <a href="https://quaternius.com" target="_blank" rel="noopener">Quaternius</a> (CC0) · Sounds: Wikimedia Commons / generated · Made for game developers</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
